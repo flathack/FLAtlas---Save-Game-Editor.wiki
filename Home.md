@@ -9,8 +9,8 @@
 
 | Language | Link |
 |---|---|
-| 🇩🇪 **Deutsch** | [HELP.de.md](HELP.de.md) |
-| 🇬🇧 **English** | [HELP.en.md](HELP.en.md) |
+| 🇩🇪 **Deutsch** |  |
+| 🇬🇧 **English** | https://github.com/flathack/FLAtlas---Save-Game-Editor/wiki/Help-%E2%80%90-EN |
 
 ---
 
