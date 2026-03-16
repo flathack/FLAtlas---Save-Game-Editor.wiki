@@ -1,6 +1,6 @@
 # FLAtlas Savegame Editor — Hilfe
 
-**Version:** 0.1.6  
+**Version:** 0.2.0  
 **Entwickelt von:** Aldenmar Odin — flathack  
 **GitHub:** [github.com/flathack/FLAtlas---Save-Game-Editor](https://github.com/flathack/FLAtlas---Save-Game-Editor)  
 **Discord:** [discord.com/invite/RENtMMcc](https://discord.com/invite/RENtMMcc)
@@ -351,7 +351,7 @@ Wenn ein Savegame Einträge enthält, die nicht zur konfigurierten Freelancer-In
 | **Edit** | Path Settings |
 | **View** | Center Current System, Language, Theme |
 | **Tools** | Check Savegame, Reset Config |
-| **Help** | Quick Help, Check for Updates, About |
+| **Help** | Quick Help, Online Help (Wiki), Check for Updates, About |
 
 ---
 
@@ -395,6 +395,21 @@ Mögliche Ergebnisse:
 - **Update verfügbar:** Link zum Download der neuen Version
 - **Voraus:** Installierte Version ist neuer als das letzte Release (z.B. Entwicklungsversion)
 - **Fehler:** Netzwerkproblem oder API nicht erreichbar
+
+### Auto-Updater
+
+Wenn der Editor als gepackte Windows-Version (.exe) läuft und ein passendes Update-Paket im Release vorhanden ist, erscheint im Update-Dialog zusätzlich der Button **"Update installieren"**.
+
+Der Auto-Update-Vorgang:
+1. Das Update wird heruntergeladen (Fortschrittsanzeige)
+2. Das Archiv wird entpackt
+3. Der Updater-Prozess (`FLEditorUpdater.exe`) wird gestartet
+4. Der Editor wird beendet
+5. Der Updater wartet bis der Editor geschlossen ist, kopiert die neuen Dateien und startet den Editor neu
+
+**Hinweis:** Bei der Python-Entwicklungsversion steht nur der manuelle Download über "Open Download" zur Verfügung.
+
+**Help → Online Help (Wiki)** öffnet die [Online-Hilfe](https://github.com/flathack/FLAtlas---Save-Game-Editor/wiki) im Browser.
 
 ---
 
@@ -449,4 +464,4 @@ A: Typische Pfade:
 
 ---
 
-*FLAtlas Savegame Editor v0.1.6 — Aldenmar Odin / flathack*
+*FLAtlas Savegame Editor v0.2.0 — Aldenmar Odin / flathack*
