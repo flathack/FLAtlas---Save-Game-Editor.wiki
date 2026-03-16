@@ -9,7 +9,7 @@
 
 | Language | Link |
 |---|---|
-| 🇩🇪 **Deutsch** |  |
+| 🇩🇪 **Deutsch** | https://github.com/flathack/FLAtlas---Save-Game-Editor/wiki/Hilfe-%E2%80%90-DE |
 | 🇬🇧 **English** | https://github.com/flathack/FLAtlas---Save-Game-Editor/wiki/Help-%E2%80%90-EN |
 
 ---
